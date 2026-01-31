@@ -1,0 +1,2 @@
+Supervised learning is a machine learning technique where models are trained using labeled data.
+Unsupervised learning works on unlabeled data to find hidden patterns.
